@@ -1,0 +1,67 @@
+/* ===== PRODUCT GRID ===== */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 30px;
+}
+
+/* ===== PRODUCT CARD ===== */
+.product-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  height: 100%;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== PRODUCT IMAGE ===== */
+.product-card img {
+  height: 180px;
+  width: 100%;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* ===== TITLE ===== */
+.product-card h4 {
+  font-size: 15px;
+  min-height: 45px; /* Keeps all titles same height */
+  margin-bottom: 10px;
+}
+
+/* ===== PRICE ===== */
+.product-card p {
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+/* ===== BUTTON ===== */
+.product-card button {
+  margin-top: auto; /* Push button to bottom */
+  padding: 10px;
+  background: #111;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.product-card button:hover {
+  background: #00bcd4;
+}

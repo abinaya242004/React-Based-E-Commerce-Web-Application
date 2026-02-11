@@ -1,0 +1,126 @@
+/* ===== CONTAINER ===== */
+.product-details-container {
+  display: flex;
+  align-items: center;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 30px;
+  gap: 40px;
+
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.product-details-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== IMAGE SECTION ===== */
+.product-details-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-details-img img {
+  width: 100%;
+  max-width: 400px;
+  height: 350px;
+  object-fit: contain;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.product-details-img img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== INFO SECTION ===== */
+.product-details-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* TITLE */
+.product-details-info h2 {
+  font-size: 24px;
+  color: #222;
+}
+
+/* CATEGORY */
+.product-category {
+  color: #888;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* PRICE */
+.product-price {
+  color: #111;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* DESCRIPTION */
+.product-description {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* BUTTON */
+.product-details-info button {
+  margin-top: 10px;
+  width: fit-content;
+  padding: 12px 25px;
+
+  background-color: #111;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+
+  transition:
+    background 0.3s ease,
+    transform 0.2s ease;
+}
+
+.product-details-info button:hover {
+  background-color: #00bcd4;
+  transform: translateY(-2px);
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .product-details-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .product-details-img img {
+    height: 280px;
+  }
+
+  .product-details-info {
+    align-items: center;
+  }
+
+  .product-details-info button {
+    width: 100%;
+  }
+}
